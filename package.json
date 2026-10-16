@@ -13,12 +13,13 @@
     "publish": true
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^13.6.1",
-    "@astrojs/mdx": "^6.0.2",
-    "@astrojs/rss": "^4.0.18",
-    "@astrojs/sitemap": "^3.7.3",
-    "astro": "^6.4.4",
-    "typescript": "5.8.3"
+    "@astrojs/cloudflare": "^14.4.0",
+    "@astrojs/mdx": "^8.1.0",
+    "@astrojs/rss": "^4.0.19",
+    "@astrojs/sitemap": "^3.7.4",
+    "astro": "^7.4.0",
+    "typescript": "5.8.3",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "wrangler": "^4.98.0"
@@ -33,8 +34,5 @@
     "preview": "astro build && wrangler dev",
     "generate-types": "wrangler types"
   },
-  "type": "module",
-  "overrides": {
-    "vite": "^7"
-  }
+  "type": "module"
 }
