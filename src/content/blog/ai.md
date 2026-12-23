@@ -2,7 +2,7 @@
 title: "AI for blog posts"
 description: "Using AI to help write blog posts"
 pubDate: 2025-10-17
-lastUpdated: 2025-10-25
+updatedDate: 2025-10-25
 heroImage: 'https://images.cyroth.com/fake-news.jpg'
 ---
 Exploring how AI can assist in generating content for blog posts. This includes drafting ideas, structuring articles, and even writing sections of text.

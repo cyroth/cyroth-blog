@@ -3,7 +3,7 @@ title: Desktop new OS
 description: Moving to Arch Linux
 pubDate: 2025-12-24
 heroImage: https://images.cyroth.com/arch-fastfind.png
-lastUpdated: 2026-05-09
+updatedDate: 2026-05-09
 ---
 
 After far too much time putting up with Windows just to play games, I just had enough one day and thought I'd finally give gaming on Linux a go.

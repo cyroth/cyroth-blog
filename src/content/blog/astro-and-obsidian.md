@@ -2,7 +2,7 @@
 title: Publishing with Obsidian
 description: An experiment in using Obsidian for blog posts
 pubDate: 2026-05-09
-lastUpdated: 2026-05-10
+updatedDate: 2026-05-10
 heroImage: https://images.cyroth.com/blog/Gemini_Generated_Image_gfzhctgfzhctgfzh.png
 ---
 An experiment with using Obsidian to create blog posts.
