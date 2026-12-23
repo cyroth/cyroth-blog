@@ -204,3 +204,7 @@ dist
 ### Obisdian ###
 .obsidian
 .trash
+
+worker-configuration.d.ts
+
+.cloudflare/

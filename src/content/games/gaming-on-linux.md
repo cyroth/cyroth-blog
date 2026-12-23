@@ -1,5 +1,5 @@
 ---
-title: gaming on linux
+title: Gaming on linux
 description: My time gaming on linux
 pubDate: 2026-05-13
 heroImage: https://images.cyroth.com/blog/linux-gaming.png
